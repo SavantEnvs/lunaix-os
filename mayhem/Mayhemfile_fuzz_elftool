@@ -1,0 +1,8 @@
+project: savantenvs/lunaix-os
+target: fuzz-elftool
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-elftool/testsuite
+cmds:
+  - cmd: /mayhem/elftool -p -i @@
+    timeout: 5

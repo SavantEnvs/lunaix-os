@@ -1,0 +1,1 @@
+lunaix kdebug nosmp rootfs=iso9660 initrd=/boot/init.img loglevel=7

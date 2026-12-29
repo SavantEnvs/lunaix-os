@@ -1,0 +1,9 @@
+project: savantenvs/lunaix-os
+target: fuzz-dt-load
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-dt-load/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_dt_load
+    libfuzzer: true
+    timeout: 5

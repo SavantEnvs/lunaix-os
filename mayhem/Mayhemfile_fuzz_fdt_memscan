@@ -1,0 +1,9 @@
+project: savantenvs/lunaix-os
+target: fuzz-fdt-memscan
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-fdt-memscan/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_fdt_memscan
+    libfuzzer: true
+    timeout: 5
